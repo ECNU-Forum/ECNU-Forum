@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /settings
+Disallow: /notifications
+Disallow: /logout
+
+Sitemap: https://ecnu.im/sitemap.xml
