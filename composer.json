@@ -26,24 +26,18 @@
         "afrux/news-widget": "*",
         "askvortsov/flarum-auto-moderator": "*",
         "askvortsov/flarum-markdown-tables": "*",
-        "askvortsov/flarum-moderator-warnings": "^0.6.1",
         "askvortsov/flarum-rich-text": "*",
         "clarkwinkelmann/flarum-ext-circle-groups": "^1.0",
         "clarkwinkelmann/flarum-ext-emojionearea": "^1.0",
         "clarkwinkelmann/flarum-ext-likes-received": "^1.0",
         "cweagans/composer-patches": "^1.7",
         "ecnu-forum/flarum-ext-chinese-search-mariadb": "^0.1.0",
-        "ecnu-im/asirem-admin": "^1.0",
         "ecnu-im/fancybox": "@dev",
-        "ecnu-im/flarum-link-preview": "@dev",
         "ecnu-im/sticky-sidenav": "^1.0",
-        "ecnu-im/topic-starter-label": "@dev",
-        "extiverse/mercury": "*",
-        "flarum-lang/chinese-simplified": "v1.1.1.1220",
+        "flarum-lang/chinese-simplified": "^1.1",
         "flarum/approval": "*",
         "flarum/bbcode": "*",
-        "flarum/core": "^1.2",
-        "flarum/emoji": "*",
+        "flarum/core": "^1.8.22",
         "flarum/flags": "*",
         "flarum/lang-english": "*",
         "flarum/likes": "*",
@@ -51,14 +45,12 @@
         "flarum/markdown": "*",
         "flarum/mentions": "*",
         "flarum/nicknames": "*",
-        "flarum/pusher": "*",
         "flarum/statistics": "*",
         "flarum/sticky": "*",
         "flarum/subscriptions": "*",
         "flarum/suspend": "*",
         "flarum/tags": "*",
         "fof/byobu": "*",
-        "fof/drafts": "*",
         "fof/follow-tags": "*",
         "fof/formatting": "*",
         "fof/ignore-users": "*",
@@ -67,9 +59,8 @@
         "fof/merge-discussions": "*",
         "fof/nightmode": "^1.4",
         "fof/pages": "^1.0",
-        "fof/polls": "^1.0",
         "fof/reactions": "*",
-        "fof/recaptcha": "^1.0",
+        "fof/sitemap": "~2.3.3",
         "fof/terms": "^1.1",
         "fof/upload": "^1.1",
         "fof/user-bio": "*",
@@ -78,31 +69,34 @@
         "ianm/synopsis": "^1.2",
         "jslirola/flarum-ext-login2seeplus": "^0.2.0",
         "justoverclock/hot-discussions": "*",
-        "justoverclock/og-meta-tag": "*",
         "league/flysystem-aws-s3-v3": "1.*",
-        "malago/flarum-ext-fancybox": "^0.3.0",
         "michaelbelgium/flarum-discussion-views": "^7.1",
         "nearata/flarum-ext-no-self-likes": "^1.2",
         "nearata/flarum-ext-signup-confirm-password": "^3.0",
-        "noriods/auto-more": "^1.0",
         "nyu8/flarum-email-filter": "^1.0",
         "pipecraft/flarum-ext-id-slug": "^1.1",
         "swaggymacro/only-starter": "^0.6.3",
-        "the-turk/flarum-stickiest": "^2.0.1",
+        "v17development/flarum-seo": "^3.0.6",
         "v17development/flarum-user-badges": "^1.0",
-        "yannisme/oxotheme": "^2.1",
-        "zerosonesfun/elint": "^3.4",
-        "zerosonesfun/flarum-up": "*"
+        "yannisme/oxotheme": "^2.1"
     },
     "config": {
         "preferred-install": "dist",
         "sort-packages": true,
         "allow-plugins": {
-            "cweagans/composer-patches": true
+            "cweagans/composer-patches": true,
+            "php-http/discovery": false
         }
     },
     "repositories": [{
         "type": "path",
         "url": "packages/*"
-    }]
+    }],
+    "extra": {
+        "patches": {
+            "justoverclock/hot-discussions": {
+                "Rank hot discussions created in the last 365 days": "patches/hot-discussions-recent-year.patch"
+            }
+        }
+    }
 }
