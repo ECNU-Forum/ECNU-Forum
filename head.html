@@ -1,0 +1,42 @@
+<!-- Extra <head> tags for the forum frontend, loaded by extend.php. -->
+<link rel="apple-touch-icon" href="/assets/ecnuim-ios@touch-icon-iphone.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/assets/ecnuim-ios@touch-icon-ipad.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/ecnuim-ios@touch-icon-iphone-retina.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/assets/ecnuim-ios@touch-icon-ipad-retina.png">
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<script>
+  // WeChat's in-app browser overlaps the mobile bottom tab bar; pad it.
+  if (/micromessenger/i.test(navigator.userAgent)) {
+    (function pad(retries) {
+      setTimeout(function () {
+        var tab = document.querySelector('.MobileTab-items');
+        if (tab) tab.style.setProperty('padding-bottom', '34px', 'important');
+        else if (retries > 0) pad(retries - 1);
+      }, 250);
+    })(1);
+  }
+</script>
+<script>
+  // Swap the header logo to match the active light/dark stylesheet.
+  setTimeout(function () {
+    var media = window.matchMedia('(prefers-color-scheme: dark)');
+    var autoDark = function () {
+      return document.querySelector('link[rel="stylesheet"][media="(prefers-color-scheme: dark)"]') != null;
+    };
+    var setLogo = function (dark) {
+      var logo = document.querySelector('img[class="Header-logo"]');
+      if (logo) logo.src = dark ? '/assets/logo-dark-mode.png' : '/assets/logo-light-mode.png';
+    };
+    var sync = function () {
+      if (autoDark()) return setLogo(media.matches);
+      var theme = document.querySelector('link[rel="stylesheet"][class*="nightmode"]');
+      if (theme) setLogo(theme.href.includes('forum-dark.css'));
+    };
+    sync();
+    if (typeof media.addEventListener === 'function') media.addEventListener('change', sync);
+    new MutationObserver(function () { if (!autoDark()) sync(); })
+      .observe(document.head, { attributes: true, childList: true, subtree: true });
+  }, 250);
+</script>
+<script defer src="/js/pangu-4.0.7.min.js"></script>
+<script>document.addEventListener("DOMContentLoaded", () => { pangu.autoSpacingPage(); });</script>

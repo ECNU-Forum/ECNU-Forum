@@ -27,9 +27,7 @@ return [
         }),
     (new Extend\Frontend('forum'))
         ->content(function (Document $document) {
-            $document->head[] = '
-<script defer src="/js/pangu-4.0.7.min.js"></script>
-<script>document.addEventListener("DOMContentLoaded", () => { pangu.autoSpacingPage(); });</script>';
+            $document->head[] = file_get_contents(__DIR__.'/head.html');
             // Runs after app boot: floor numbers (#54) and a "forgot school email" link in sign-up (#74).
             $document->foot[] = '
 <script>

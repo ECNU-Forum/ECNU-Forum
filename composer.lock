@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1f4573f89c3dc2c49b093534ebf83e6c",
+    "content-hash": "aafd3176b311b43277cb32146c2bd881",
     "packages": [
         {
             "name": "acpl/mobile-tab",
@@ -4632,6 +4632,88 @@
             "time": "2025-09-01T15:14:22+00:00"
         },
         {
+            "name": "fof/synopsis",
+            "version": "1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/FriendsOfFlarum/synopsis.git",
+                "reference": "34e718e0da5c59b9e2c21c1f29d4b6add07871f7"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/FriendsOfFlarum/synopsis/zipball/34e718e0da5c59b9e2c21c1f29d4b6add07871f7",
+                "reference": "34e718e0da5c59b9e2c21c1f29d4b6add07871f7",
+                "shasum": ""
+            },
+            "require": {
+                "flarum/core": "^1.8.0",
+                "flarum/tags": "*"
+            },
+            "replace": {
+                "ianm/synopsis": "*"
+            },
+            "require-dev": {
+                "flarum/core": "*",
+                "flarum/phpstan": "*",
+                "flarum/testing": "^1.0.0",
+                "symfony/var-dumper": "*"
+            },
+            "type": "flarum-extension",
+            "extra": {
+                "flarum-cli": {
+                    "modules": {
+                        "githubActions": true,
+                        "backendTesting": true
+                    }
+                },
+                "flarum-extension": {
+                    "icon": {
+                        "name": "fas fa-comment-dots",
+                        "color": "#fff",
+                        "backgroundColor": "#e74c3c"
+                    },
+                    "title": "FoF Synopsis",
+                    "category": "feature"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "FoF\\Synopsis\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "IanM",
+                    "email": "ian@flarum.org"
+                }
+            ],
+            "description": "Show summary excerpts on discussion lists.",
+            "keywords": [
+                "discussion",
+                "excerpt",
+                "excerpts",
+                "flarum",
+                "summaries",
+                "summary",
+                "synopsis"
+            ],
+            "support": {
+                "forum": "https://discuss.flarum.org/d/37231",
+                "issues": "https://github.com/friendsofflarum/synopsis/issues",
+                "source": "https://github.com/friendsofflarum/synopsis"
+            },
+            "funding": [
+                {
+                    "url": "https://www.buymeacoffee.com/ianm1"
+                }
+            ],
+            "time": "2025-04-30T13:20:49+00:00"
+        },
+        {
             "name": "fof/terms",
             "version": "1.5.0",
             "source": {
@@ -5275,161 +5357,6 @@
                 }
             ],
             "time": "2026-11-21T23:48:40+00:00"
-        },
-        {
-            "name": "ianm/html-head",
-            "version": "1.2.4",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/imorland/html-head.git",
-                "reference": "58839bba424b358113a8c1991ba2ee01ef5239f7"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/imorland/html-head/zipball/58839bba424b358113a8c1991ba2ee01ef5239f7",
-                "reference": "58839bba424b358113a8c1991ba2ee01ef5239f7",
-                "shasum": ""
-            },
-            "require": {
-                "flarum/core": "^1.2.0"
-            },
-            "require-dev": {
-                "flarum/phpstan": "*"
-            },
-            "type": "flarum-extension",
-            "extra": {
-                "flagrow": {
-                    "discuss": "https://discuss.flarum.org/d/25907"
-                },
-                "flarum-cli": {
-                    "modules": {
-                        "githubActions": true
-                    }
-                },
-                "flarum-extension": {
-                    "icon": {
-                        "name": "fas fa-heading",
-                        "color": "#fff",
-                        "backgroundColor": "#0072e3"
-                    },
-                    "title": "HTML Head Items",
-                    "category": "feature"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "IanM\\HtmlHead\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "IanM",
-                    "homepage": "https://discuss.flarum.org/u/ianm"
-                }
-            ],
-            "description": "Add custom items to the HTML <head> attributes",
-            "keywords": [
-                "custom",
-                "flarum",
-                "head",
-                "headers",
-                "html"
-            ],
-            "support": {
-                "forum": "https://discuss.flarum.org/d/25907",
-                "issues": "https://github.com/imorland/html-head/issues",
-                "source": "https://github.com/imorland/html-head"
-            },
-            "funding": [
-                {
-                    "url": "https://www.buymeacoffee.com/ianm1"
-                }
-            ],
-            "time": "2024-07-30T10:32:16+00:00"
-        },
-        {
-            "name": "ianm/synopsis",
-            "version": "1.3.7",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/imorland/synopsis.git",
-                "reference": "a8ab022311133a83ae5e5865ba03b8b0cecd2656"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/imorland/synopsis/zipball/a8ab022311133a83ae5e5865ba03b8b0cecd2656",
-                "reference": "a8ab022311133a83ae5e5865ba03b8b0cecd2656",
-                "shasum": ""
-            },
-            "require": {
-                "flarum/core": "^1.8.0",
-                "flarum/tags": "*"
-            },
-            "conflict": {
-                "jordanjay29/flarum-ext-summaries": "*"
-            },
-            "require-dev": {
-                "flarum/core": "*",
-                "flarum/phpstan": "*",
-                "flarum/testing": "^1.0.0",
-                "symfony/var-dumper": "*"
-            },
-            "type": "flarum-extension",
-            "extra": {
-                "flagrow": {
-                    "discuss": "https://discuss.flarum.org/d/25772"
-                },
-                "flarum-extension": {
-                    "icon": {
-                        "name": "fas fa-comment-dots",
-                        "color": "#fff",
-                        "backgroundColor": "#0072e3"
-                    },
-                    "title": "Synopsis",
-                    "category": "feature"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "IanM\\Synopsis\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "IanM",
-                    "homepage": "https://discuss.flarum.org/u/ianm"
-                }
-            ],
-            "description": "Show summary excerpts on discussion lists.",
-            "keywords": [
-                "discussion",
-                "excerpt",
-                "excerpts",
-                "flarum",
-                "summaries",
-                "summary",
-                "synopsis"
-            ],
-            "support": {
-                "forum": "https://discuss.flarum.org/d/25772",
-                "issues": "https://github.com/imorland/synopsis/issues",
-                "source": "https://github.com/imorland/synopsis"
-            },
-            "funding": [
-                {
-                    "url": "https://www.buymeacoffee.com/ianm1"
-                }
-            ],
-            "abandoned": "fof/synopsis",
-            "time": "2024-11-27T12:22:41+00:00"
         },
         {
             "name": "illuminate/bus",
@@ -6767,60 +6694,6 @@
                 }
             ],
             "time": "2020-06-13T08:05:20+00:00"
-        },
-        {
-            "name": "jslirola/flarum-ext-login2seeplus",
-            "version": "v0.2.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/jslirola/flarum-ext-login2seeplus.git",
-                "reference": "14257e206a02655732e03f989eef0516c8e5697b"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/jslirola/flarum-ext-login2seeplus/zipball/14257e206a02655732e03f989eef0516c8e5697b",
-                "reference": "14257e206a02655732e03f989eef0516c8e5697b",
-                "shasum": ""
-            },
-            "require": {
-                "flarum/core": "^1.0"
-            },
-            "type": "flarum-extension",
-            "extra": {
-                "flarum-extension": {
-                    "icon": {
-                        "name": "fas fa-eye",
-                        "color": "#fff",
-                        "backgroundColor": "#ff1a00"
-                    },
-                    "title": "Login2SeePlus",
-                    "category": "discussion"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "JSLirola\\Login2SeePlus\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "JSLirola"
-                }
-            ],
-            "description": "Make posts hidden for visitors.",
-            "keywords": [
-                "discussion"
-            ],
-            "support": {
-                "forum": "https://discuss.flarum.org/d/24193-login-2-see-plus",
-                "issues": "https://github.com/jslirola/flarum-ext-login2seeplus/issues",
-                "source": "https://github.com/jslirola/flarum-ext-login2seeplus"
-            },
-            "time": "2022-08-02T17:22:14+00:00"
         },
         {
             "name": "justoverclock/hot-discussions",
